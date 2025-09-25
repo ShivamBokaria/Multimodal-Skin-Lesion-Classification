@@ -1,0 +1,11 @@
+torch
+numpy
+pandas
+tqdm
+scikit-learn
+opencv-python
+albumentations
+efficientnet_pytorch
+Pillow
+wandb
+warmup-scheduler
